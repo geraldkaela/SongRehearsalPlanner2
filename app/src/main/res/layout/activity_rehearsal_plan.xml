@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        android:elevation="@dimen/elevation_medium">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/primary"
+            app:title="@string/rehearsal_plan_title"
+            app:titleTextColor="@color/white"
+            app:titleTextAppearance="@style/TextAppearance.App.Headline6" />
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="@dimen/spacing_medium"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <!-- Enhanced Plan Info Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="@dimen/spacing_large"
+            app:cardElevation="@dimen/elevation_medium"
+            app:cardCornerRadius="@dimen/corner_radius_large"
+            app:strokeColor="@color/primary_light"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="@dimen/card_padding"
+                android:background="@drawable/card_gradient">
+
+                <TextView
+                    android:id="@+id/textViewPlanName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Rehearsal Plan"
+                    android:textSize="@dimen/text_size_xxlarge"
+                    android:textColor="@color/white"
+                    android:textStyle="bold"
+                    android:fontFamily="sans-serif-medium" />
+
+                <TextView
+                    android:id="@+id/textViewPlanDate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_small"
+                    android:text="Date: Not set"
+                    android:textSize="@dimen/text_size_medium"
+                    android:textColor="@color/white"
+                    android:fontFamily="sans-serif-light"
+                    android:alpha="0.9" />
+
+                <!-- Enhanced Timer Display -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_large"
+                    android:orientation="vertical"
+                    android:background="@drawable/timer_background"
+                    android:padding="@dimen/spacing_medium"
+                    app:cardCornerRadius="@dimen/corner_radius_medium">
+
+                    <TextView
+                        android:id="@+id/textViewTimer"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="00:00:00"
+                        android:textSize="28sp"
+                        android:textColor="@color/primary"
+                        android:textStyle="bold"
+                        android:fontFamily="sans-serif-medium"
+                        android:contentDescription="@string/timer_description"
+                        android:gravity="center"
+                        android:layout_marginBottom="@dimen/spacing_medium" />
+
+                    <!-- Timer Control Buttons -->
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center">
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/buttonStartTimer"
+                            style="@style/Widget.App.Button"
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/button_height_normal"
+                            android:layout_weight="1"
+                            android:layout_marginEnd="@dimen/spacing_small"
+                            android:text="@string/start_rehearsal"
+                            android:textSize="@dimen/text_size_small"
+                            app:cornerRadius="@dimen/corner_radius_medium" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/buttonPauseTimer"
+                            style="@style/Widget.App.Button.Outline"
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/button_height_normal"
+                            android:layout_weight="1"
+                            android:layout_marginEnd="@dimen/spacing_small"
+                            android:text="@string/pause_timer"
+                            android:textSize="@dimen/text_size_small"
+                            android:visibility="gone"
+                            app:cornerRadius="@dimen/corner_radius_medium" />
+
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/buttonRestartTimer"
+                            style="@style/Widget.App.Button.Outline"
+                            android:layout_width="0dp"
+                            android:layout_height="@dimen/button_height_normal"
+                            android:layout_weight="1"
+                            android:text="@string/restart_timer"
+                            android:textSize="@dimen/text_size_small"
+                            android:visibility="gone"
+                            app:cornerRadius="@dimen/corner_radius_medium" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Enhanced Songs Section Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Songs in Plan"
+            android:textSize="@dimen/text_size_large"
+            android:textColor="@color/text_primary"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:layout_marginBottom="@dimen/spacing_medium"
+            android:drawableLeft="@android:drawable/ic_menu_agenda"
+            android:drawablePadding="@dimen/spacing_small"
+            android:drawableTint="@color/primary" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerViewPlanSongs"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:clipToPadding="false"
+            android:paddingBottom="@dimen/spacing_medium" />
+
+        <TextView
+            android:id="@+id/textViewEmptyPlan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="No songs in plan yet.\nTap + to add songs from your library!"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/text_size_medium"
+            android:textAlignment="center"
+            android:fontFamily="sans-serif-light"
+            android:drawableTop="@android:drawable/ic_menu_add"
+            android:drawablePadding="@dimen/spacing_medium"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fabAddSongToPlan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="@dimen/spacing_large"
+        android:contentDescription="@string/add_songs_to_plan"
+        app:srcCompat="@android:drawable/ic_input_add"
+        app:backgroundTint="@color/accent"
+        app:tint="@color/white"
+        app:elevation="@dimen/elevation_xlarge"
+        app:borderWidth="0dp" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

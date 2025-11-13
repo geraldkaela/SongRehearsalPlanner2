@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Enhanced Spacing System -->
+    <dimen name="spacing_tiny">4dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_xlarge">32dp</dimen>
+    <dimen name="spacing_xxlarge">48dp</dimen>
+
+    <!-- Touch targets - minimum 48dp for accessibility -->
+    <dimen name="min_touch_target">48dp</dimen>
+    <dimen name="large_touch_target">64dp</dimen>
+    <dimen name="xlarge_touch_target">72dp</dimen>
+
+    <!-- Enhanced Typography Scale -->
+    <dimen name="text_size_caption">10sp</dimen>
+    <dimen name="text_size_overline">12sp</dimen>
+    <dimen name="text_size_small">14sp</dimen>
+    <dimen name="text_size_medium">16sp</dimen>
+    <dimen name="text_size_large">18sp</dimen>
+    <dimen name="text_size_xlarge">20sp</dimen>
+    <dimen name="text_size_xxlarge">24sp</dimen>
+    <dimen name="text_size_xxxlarge">28sp</dimen>
+    <dimen name="text_size_display">32sp</dimen>
+
+    <!-- Enhanced Card/Item heights -->
+    <dimen name="song_item_height">88dp</dimen>
+    <dimen name="setlist_item_height">80dp</dimen>
+    <dimen name="plan_item_height">120dp</dimen>
+
+    <!-- Enhanced Icon sizes -->
+    <dimen name="icon_size_tiny">16dp</dimen>
+    <dimen name="icon_size_small">20dp</dimen>
+    <dimen name="icon_size_small_medium">24dp</dimen>
+    <dimen name="icon_size_medium">32dp</dimen>
+    <dimen name="icon_size_large">40dp</dimen>
+    <dimen name="icon_size_xlarge">48dp</dimen>
+    <dimen name="icon_size_xxlarge">56dp</dimen>
+
+    <!-- Enhanced Elevation System -->
+    <dimen name="elevation_none">0dp</dimen>
+    <dimen name="elevation_tiny">1dp</dimen>
+    <dimen name="elevation_small">2dp</dimen>
+    <dimen name="elevation_medium">4dp</dimen>
+    <dimen name="elevation_large">8dp</dimen>
+    <dimen name="elevation_xlarge">12dp</dimen>
+    <dimen name="elevation_xxlarge">16dp</dimen>
+
+    <!-- Enhanced Corner Radius System -->
+    <dimen name="corner_radius_none">0dp</dimen>
+    <dimen name="corner_radius_tiny">2dp</dimen>
+    <dimen name="corner_radius_small">4dp</dimen>
+    <dimen name="corner_radius_medium">8dp</dimen>
+    <dimen name="corner_radius_large">12dp</dimen>
+    <dimen name="corner_radius_xlarge">16dp</dimen>
+    <dimen name="corner_radius_xxlarge">24dp</dimen>
+    <dimen name="corner_radius_full">1000dp</dimen>
+
+    <!-- FAB and Button specific -->
+    <dimen name="fab_size_mini">40dp</dimen>
+    <dimen name="fab_size_normal">56dp</dimen>
+    <dimen name="button_height_small">36dp</dimen>
+    <dimen name="button_height_normal">48dp</dimen>
+    <dimen name="button_height_large">56dp</dimen>
+
+    <!-- Dialog and Card specific -->
+    <dimen name="dialog_corner_radius">16dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="card_margin">8dp</dimen>
+
+    <!-- Animation durations -->
+    <integer name="animation_duration_short">150</integer>
+    <integer name="animation_duration_medium">300</integer>
+    <integer name="animation_duration_long">500</integer>
+</resources>

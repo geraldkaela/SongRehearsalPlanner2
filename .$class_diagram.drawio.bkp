@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net">
+    <diagram name="Class Diagram">
+        <mxGraphModel dx="1422" dy="762" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+
+                <!-- Song Class -->
+                <mxCell id="song" value="&lt;table border=&quot;0&quot; cellspacing=&quot;0&quot; cellpadding=&quot;4&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;&quot;&gt;&lt;tr&gt;&lt;td align=&quot;center&quot; bgcolor=&quot;#4dabf7&quot; style=&quot;rounded=1;fontSize=12;fontWeight=bold;fillColor=#4dabf7;strokeColor=#228be6;color=white;&quot;&gt;Song&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;fontSize=10;padding:4px;&quot;&gt;id: Long&lt;br&gt;title: String&lt;br&gt;number: Integer&lt;br&gt;key: String&lt;br&gt;notes: String&lt;hr&gt;&lt;b&gt;Methods:&lt;/b&gt;&lt;br&gt;+ getTitle(): String&lt;br&gt;+ setTitle(title: String)&lt;br&gt;+ getKey(): String&lt;br&gt;+ setKey(key: String)&lt;br&gt;+ getNotes(): String&lt;br&gt;+ setNotes(notes: String)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="80" y="100" width="160" height="180" as="geometry"/>
+                </mxCell>
+
+                <!-- Setlist Class -->
+                <mxCell id="setlist" value="&lt;table border=&quot;0&quot; cellspacing=&quot;0&quot; cellpadding=&quot;4&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;&quot;&gt;&lt;tr&gt;&lt;td align=&quot;center&quot; bgcolor=&quot;#20c997&quot; style=&quot;rounded=1;fontSize=12;fontWeight=bold;fillColor=#20c997;strokeColor=#0ca678;color=white;&quot;&gt;Setlist&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;fontSize=10;padding:4px;&quot;&gt;id: Long&lt;br&gt;name: String&lt;br&gt;description: String&lt;br&gt;date: Date&lt;hr&gt;&lt;b&gt;Methods:&lt;/b&gt;&lt;br&gt;+ getName(): String&lt;br&gt;+ setName(name: String)&lt;br&gt;+ getDate(): Date&lt;br&gt;+ setDate(date: Date)&lt;br&gt;+ getDescription(): String&lt;br&gt;+ setDescription(desc: String)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="80" y="320" width="160" height="180" as="geometry"/>
+                </mxCell>
+
+                <!-- SetlistItem Class -->
+                <mxCell id="setlistItem" value="&lt;table border=&quot;0&quot; cellspacing=&quot;0&quot; cellpadding=&quot;4&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;&quot;&gt;&lt;tr&gt;&lt;td align=&quot;center&quot; bgcolor=&quot;#fd7e14&quot; style=&quot;rounded=1;fontSize=12;fontWeight=bold;fillColor=#fd7e14;strokeColor=#f76707;color=white;&quot;&gt;SetlistItem&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;fontSize=10;padding:4px;&quot;&gt;id: Long&lt;br&gt;setlistId: Long&lt;br&gt;songId: Long&lt;br&gt;orderIndex: Integer&lt;hr&gt;&lt;b&gt;Methods:&lt;/b&gt;&lt;br&gt;+ getOrderIndex(): Integer&lt;br&gt;+ setOrderIndex(index: Integer)&lt;br&gt;+ getSongId(): Long&lt;br&gt;+ setSongId(id: Long)&lt;br&gt;+ getSetlistId(): Long&lt;br&gt;+ setSetlistId(id: Long)&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="80" y="540" width="160" height="180" as="geometry"/>
+                </mxCell>
+
+                <!-- SongDao Interface -->
+                <mxCell id="songDao" value="&lt;table border=&quot;0&quot; cellspacing=&quot;0&quot; cellpadding=&quot;4&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;&quot;&gt;&lt;tr&gt;&lt;td align=&quot;center&quot; bgcolor=&quot;#7950f2&quot; style=&quot;rounded=1;fontSize=12;fontWeight=bold;fillColor=#7950f2;strokeColor=#6741d9;color=white;&quot;&gt;SongDao&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;fontSize=10;padding:4px;&quot;&gt;&lt;b&gt;Methods:&lt;/b&gt;&lt;br&gt;+ insert(song: Song): Long&lt;br&gt;+ update(song: Song): void&lt;br&gt;+ delete(song: Song): void&lt;br&gt;+ getAllSongs(): List&amp;lt;Song&amp;gt;&lt;br&gt;+ getSongById(id: Long): Song&lt;br&gt;+ searchSongs(query: String): List&amp;lt;Song&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="280" y="100" width="160" height="160" as="geometry"/>
+                </mxCell>
+
+                <!-- SetlistDao Interface -->
+                <mxCell id="setlistDao" value="&lt;table border=&quot;0&quot; cellspacing=&quot;0&quot; cellpadding=&quot;4&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;&quot;&gt;&lt;tr&gt;&lt;td align=&quot;center&quot; bgcolor=&quot;#e64980&quot; style=&quot;rounded=1;fontSize=12;fontWeight=bold;fillColor=#e64980;strokeColor=#d6336c;color=white;&quot;&gt;SetlistDao&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;fontSize=10;padding:4px;&quot;&gt;&lt;b&gt;Methods:&lt;/b&gt;&lt;br&gt;+ insert(setlist: Setlist): Long&lt;br&gt;+ update(setlist: Setlist): void&lt;br&gt;+ delete(setlist: Setlist): void&lt;br&gt;+ getAllSetlists(): List&amp;lt;Setlist&amp;gt;&lt;br&gt;+ getSetlistById(id: Long): Setlist&lt;br&gt;+ getSetlistsByDate(range: Date): List&amp;lt;Setlist&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="280" y="300" width="160" height="160" as="geometry"/>
+                </mxCell>
+
+                <!-- SetlistItemDao Interface -->
+                <mxCell id="setlistItemDao" value="&lt;table border=&quot;0&quot; cellspacing=&quot;0&quot; cellpadding=&quot;4&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;&quot;&gt;&lt;tr&gt;&lt;td align=&quot;center&quot; bgcolor=&quot;#fab005&quot; style=&quot;rounded=1;fontSize=12;fontWeight=bold;fillColor=#fab005;strokeColor=#f59f00;color=white;&quot;&gt;SetlistItemDao&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;fontSize=10;padding:4px;&quot;&gt;&lt;b&gt;Methods:&lt;/b&gt;&lt;br&gt;+ insert(item: SetlistItem): Long&lt;br&gt;+ update(item: SetlistItem): void&lt;br&gt;+ delete(item: SetlistItem): void&lt;br&gt;+ getItemsBySetlist(id: Long): List&amp;lt;SetlistItem&amp;gt;&lt;br&gt;+ deleteBySetlist(id: Long): void&lt;br&gt;+ getSongsForSetlist(id: Long): List&amp;lt;Song&amp;gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="280" y="500" width="160" height="160" as="geometry"/>
+                </mxCell>
+
+                <!-- AppDatabase -->
+                <mxCell id="db" value="&lt;table border=&quot;0&quot; cellspacing=&quot;0&quot; cellpadding=&quot;4&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;&quot;&gt;&lt;tr&gt;&lt;td align=&quot;center&quot; bgcolor=&quot;#495057&quot; style=&quot;rounded=1;fontSize=12;fontWeight=bold;fillColor=#495057;strokeColor=#343a40;color=white;&quot;&gt;AppDatabase&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td style=&quot;fontSize=10;padding:4px;&quot;&gt;INSTANCE: AppDatabase&lt;hr&gt;&lt;b&gt;Methods:&lt;/b&gt;&lt;br&gt;+ getInstance(): AppDatabase&lt;br&gt;+ songDao(): SongDao&lt;br&gt;+ setlistDao(): SetlistDao&lt;br&gt;+ setlistItemDao(): SetlistItemDao&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="280" y="700" width="160" height="140" as="geometry"/>
+                </mxCell>
+
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
